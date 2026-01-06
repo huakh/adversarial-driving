@@ -1,0 +1,4 @@
+# file: /fs1/private/user/huakanghui/code/HUGSIM/workdir/adversarial_impl/safety_shield.py
+# hypothesis_version: 6.148.8
+
+[0.0, 0.1, 0.2, 0.5, 1.0, 1.5, 2.0, 4.5, 5.0, 10.0, 100, 'allow_all', 'allow_ego_contact', 'approach', 'avoid_all', 'boundary_slowdown', 'check_error', 'detach', 'ego', 'engage', 'far_from_road', 'follow', 'freeze', 'imminent', 'inf', 'lane_deviation', 'nominal', 'numpy', 'ok', 'potential', 'slow_down']

@@ -1,0 +1,4 @@
+# file: /fs1/private/user/huakanghui/code/HUGSIM/workdir/adversarial_impl/trajectory_safety.py
+# hypothesis_version: 6.148.8
+
+[0.0, 0.1, 0.5, 1.0, 2.0, 'Invalid trajectory', 'LaneGraph', 'Trajectory', 'active_collision', 'inf', 'none', 'physics_violation', 'road_boundary', 'stop_blocking']

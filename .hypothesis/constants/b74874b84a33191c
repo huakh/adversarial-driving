@@ -1,0 +1,4 @@
+# file: /fs1/private/user/huakanghui/code/HUGSIM/workdir/adversarial_impl/nominal_policy.py
+# hypothesis_version: 6.148.8
+
+[0.0, 0.01, 0.1, 0.2, 0.3, 0.5, 0.6, 1.2, 1.5, 2.0, 3.5, 4.0, 5.0, 10.0, 100.0, 100, '_last_yaw_rate', 'inf']

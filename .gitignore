@@ -1,0 +1,37 @@
+*.pyc
+.vscode
+.idea
+.DS_Store
+.nfs*
+__pycache__
+*.pth
+output
+build
+shell
+private
+apex
+# pixi environments
+.pixi
+*.egg-info
+
+# Large data directories (not suitable for GitHub)
+data/
+outputs/
+hugsim_assets/
+logs/
+slurm_logs/
+assets/
+configs/
+export/
+hugsim_offline/
+logs/
+output/
+scene/
+slurm_logs/
+# Temporary files
+--ad
+--ad_cuda
+--base_path
+--camera_path
+--kinematic_path
+--scenario_path

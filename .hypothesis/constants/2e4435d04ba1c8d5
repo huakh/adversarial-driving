@@ -1,0 +1,4 @@
+# file: /fs1/private/user/huakanghui/code/HUGSIM/workdir/adversarial_impl/multi_agent_coordinator.py
+# hypothesis_version: 6.148.8
+
+[0.9, 2.0, 4.0, 'LaneGraph', 'blocker', 'chaser', 'nominal', 'squeezer']

@@ -1,0 +1,4 @@
+# file: /fs1/private/user/huakanghui/code/HUGSIM/workdir/adversarial_impl/position_analyzer.py
+# hypothesis_version: 6.148.8
+
+[1.5, 5.0, 80.0, 'LaneGraph', 'ahead', 'behind', 'chase', 'far', 'intercept', 'left', 'nominal', 'right', 'wait']

@@ -1,0 +1,4 @@
+# file: /fs1/private/user/huakanghui/code/HUGSIM/workdir/adversarial_impl/adversarial_controller.py
+# hypothesis_version: 6.148.8
+
+[0.0, 0.2, 0.3, 0.5, 2.0, 4.0, 10.0, 'LaneGraph', 'boundary_correction', 'collision_avoidance', 'current_behavior', 'current_phase', 'fallback_count', 'initial_speed', 'shield_actions', 'total_steps']

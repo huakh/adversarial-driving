@@ -1,0 +1,4 @@
+# file: /fs1/private/user/huakanghui/code/HUGSIM/workdir/adversarial_impl/behavior_selector.py
+# hypothesis_version: 6.148.8
+
+[0.0, 0.3, 0.5, 0.7, 0.8, 0.9, 1.0, 2.0, 3.0, 5.0, 10.0, 'LaneGraph', 'approach', 'block', 'brake', 'chase', 'cutin', 'engage', 'follow', 'follow_close', 'nominal', 'squeeze']

@@ -1,0 +1,14 @@
+# Add directories or file patterns to ignore during indexing (e.g. foo/ or *.csv)
+output/
+outputs/
+logs/
+slurm_logs/
+.pixi/
+ad_clients/
+hugsim_deps/
+__pycache__/
+assets/
+export/
+hugsim_assets/
+hugsim_offline/
+submodules/
