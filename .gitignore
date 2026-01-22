@@ -1,0 +1,40 @@
+# *.pyc
+# .vscode
+# .idea
+# .DS_Store
+# .nfs*
+# __pycache__
+# *.pth
+# output
+# build
+# shell
+# private
+# apex
+# # pixi environments
+.pixi/
+# *.egg-info
+.vscode/
+# # Large data directories (not suitable for GitHub)
+data/
+# hugsim_assets/
+# logs/
+ASAP/
+# slurm_logs/
+ad_clients/
+assets/
+eval_render/
+gaussian_renderer/
+gui/
+logs/
+configs/
+# export/
+sim/
+submodules/
+utils/
+
+hugsim_deps/
+# logs/
+outputs/
+scene/
+# slurm_logs/
+
